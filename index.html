@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>一ノ瀬 結衣 | YUI ICHINOSE Official Site</title>
+    <style>
+        :root {
+            --primary-color: #003366;
+            --accent-color: #e60012;
+            --bg-color: #f8f9fa;
+        }
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            margin: 0;
+            background-color: var(--bg-color);
+            color: #333;
+        }
+        header {
+            background: linear-gradient(rgba(0,51,102,0.8), rgba(0,51,102,0.8)), url('image_1.jpg') center/cover;
+            color: white;
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+        .container {
+            max-width: 900px;
+            margin: -2rem auto 2rem;
+            padding: 0 1rem;
+        }
+        .main-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        h1 { margin: 0; font-size: 2.5rem; letter-spacing: 0.1em; }
+        h2 { color: var(--primary-color); border-left: 5px solid var(--accent-color); padding-left: 10px; margin-bottom: 1.5rem; }
+        
+        /* ギャラリー/カードレイアウト */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+        .photo-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .photo-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        .photo-tag {
+            padding: 1rem;
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        /* インタビューセクション */
+        .interview-box {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+        }
+        .question {
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+        }
+        .answer {
+            background: #f0f4f8;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 0.5rem;
+            position: relative;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            background: #1a1a1a;
+            color: #777;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>一ノ瀬 結衣</h1>
+    <p>YUI ICHINOSE | 100m & 200m Sprinter</p>
+</header>
+
+<div class="container">
+    <section class="main-card">
+        <h2>Profile</h2>
+        <p>19歳。東都体育大学1年生。圧倒的なスタートの瞬発力と、ゴールまで崩れないフォームが武器。その美しさと実力からメディアでも「次世代のヒロイン」として特集される、日本陸上界期待の新星。</p>
+        <table style="width:100%; border-top: 1px solid #eee; margin-top: 1rem;">
+            <tr><td style="padding: 10px 0; color:#888;">専門種目</td><td>短距離（100m/200m）</td></tr>
+            <tr><td style="padding: 10px 0; color:#888;">自己ベスト</td><td>11.24秒 (100m)</td></tr>
+        </table>
+    </section>
+
+    <div class="grid">
+        <div class="photo-card">
+            <img src="image_1.jpg" alt="競技中">
+            <div class="photo-tag">ON THE TRACK</div>
+        </div>
+        <div class="photo-card">
+            <img src="image_2.jpg" alt="オフショット">
+            <div class="photo-tag">OFF SHOT</div>
+        </div>
+        <div class="photo-card">
+            <img src="image_3.jpg" alt="プライベート">
+            <div class="photo-tag">PRIVATE</div>
+        </div>
+        <div class="photo-card">
+            <img src="image_4.jpg" alt="インタビュー">
+            <div class="photo-tag">INTERVIEW</div>
+        </div>
+    </div>
+
+    <section class="interview-box">
+        <h2>Special Interview</h2>
+        
+        <div class="question">Q. 走る時に一番大切にしていることは？</div>
+        <div class="answer">「『自分を信じ切ること』です。スタートラインに立った時は、それまでの練習の苦しさよりも、自分が一番速いというイメージだけを頭に残すようにしています。」</div>
+
+        <div class="question">Q. 19歳の素顔、休日は何をしていますか？</div>
+        <div class="answer">「実はかなりのインドア派なんです（笑）。音楽を聴きながらゆっくり読書をしたり、たまに友達と美味しいスイーツを食べに行ったり。それが一番の息抜きですね。」</div>
+
+        <div class="question">Q. ファンの方へメッセージを</div>
+        <div class="answer">「いつも温かい応援をありがとうございます。皆さんの声が私のエンジンです。世界で戦う姿を一日でも早く見せられるよう、全力で駆け抜けます！」</div>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2025 Yui Ichinose Official. Created for Production.</p>
+</footer>
+
+</body>
+</html>
